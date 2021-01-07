@@ -1,1 +1,1 @@
-Welcome to the go-mlog wiki!
+There are some example programs available in [Examples](Examples)
