@@ -48,7 +48,7 @@ func main() {
 }
 
 func DS(offset int, sense string) int {
-	count := m.Sensor("nucleus1", sense)
+	count := m.Sensor(m.B("nucleus1"), sense)
 	if count > 0 {
 		x := m.Floor(float64(offset/displaySize)) * cellWidth
 		y := (displaySize - offset%displaySize) - cellHeight
