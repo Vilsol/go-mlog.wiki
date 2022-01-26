@@ -19,15 +19,11 @@ func main() {
 
 	if health == maxHealth {
 		print("Home")
-		pX := m.Sensor("@this", "@x")
-		pY := m.Sensor("@this", "@y")
-		m.UnitApproach(pX, pY, 10)
+		m.UnitApproach(m.ThisXf, m.ThisYf, 10)
 	} else {
 		print("Heal")
-		healX := float64(x)
-		healY := float64(y)
-		m.UnitApproach(healX, healY, 20)
-		m.UnitTarget(healX, healY, true)
+		m.UnitApproach(float64(x), float64(y), 20)
+		m.UnitTarget(float64(x), float64(y), true)
 	}
 
 	m.PrintFlush("message1")
